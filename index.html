@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rosa Northstar | AI product designer who builds</title>
+  <meta name="description" content="Rosa Northstar is an AI product designer who builds: from strategy to architecture to working code, for products where mistakes are costly.">
+  <link rel="canonical" href="https://rosanorthstar.com/">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#F7E9EC" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#222020" media="(prefers-color-scheme: dark)">
+
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://rosanorthstar.com/">
+  <meta property="og:title" content="Rosa Northstar | AI product designer who builds">
+  <meta property="og:description" content="From strategy to architecture to working code, for products where mistakes are costly.">
+  <meta name="twitter:card" content="summary">
+
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+
+  <link rel="preload" href="fonts/josefin-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/josefin-sans-latin-300-normal.woff2" as="font" type="font/woff2" crossorigin>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Rosa Northstar",
+    "jobTitle": "AI Product Designer",
+    "description": "AI product designer who builds. From strategy to architecture to working code, for products where mistakes are costly.",
+    "url": "https://rosanorthstar.com/",
+    "email": "mailto:momorosa.design@gmail.com",
+    "address": { "@type": "PostalAddress", "addressLocality": "San Francisco", "addressRegion": "CA", "addressCountry": "US" },
+    "sameAs": [
+      "https://www.linkedin.com/in/rosachoi7",
+      "https://github.com/momorosa"
+    ]
+  }
+  </script>
+
+  <style>
+    @font-face { font-family: "Josefin Sans"; font-weight: 300; font-style: normal; font-display: swap; src: url("fonts/josefin-sans-latin-300-normal.woff2") format("woff2"); }
+    @font-face { font-family: "Josefin Sans"; font-weight: 400; font-style: normal; font-display: swap; src: url("fonts/josefin-sans-latin-400-normal.woff2") format("woff2"); }
+    @font-face { font-family: "Montserrat"; font-weight: 400; font-style: normal; font-display: swap; src: url("fonts/montserrat-latin-400-normal.woff2") format("woff2"); }
+    @font-face { font-family: "Montserrat"; font-weight: 500; font-style: normal; font-display: swap; src: url("fonts/montserrat-latin-500-normal.woff2") format("woff2"); }
+
+    :root {
+      --bg: #F7E9EC;
+      --fg: #8E1F45;
+      --display: "Josefin Sans", system-ui, sans-serif;
+      --text: "Montserrat", system-ui, sans-serif;
+      --pad: clamp(1.5rem, 5vw, 4.5rem);
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #222020;
+        --fg: #E8B9C3;
+      }
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html, body { margin: 0; height: 100%; }
+    body {
+      background: var(--bg);
+      color: var(--fg);
+      font-family: var(--text);
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+    }
+
+    .page {
+      min-height: 100vh;
+      min-height: 100svh;
+      padding: var(--pad);
+      display: grid;
+      grid-template-rows: auto 1fr auto;
+      gap: clamp(3rem, 8vh, 6rem);
+    }
+
+    .logo { display: inline-block; width: clamp(40px, 4vw, 52px); line-height: 0; color: inherit; }
+    .logo svg { width: 100%; height: auto; display: block; }
+
+    main { align-self: center; max-width: 46rem; }
+
+    h1 {
+      font-family: var(--display);
+      font-weight: 400;
+      font-size: clamp(2.5rem, 6.2vw, 4.75rem);
+      line-height: 1.05;
+      letter-spacing: -0.01em;
+      margin: 0 0 0.6em;
+    }
+    .lede {
+      font-family: var(--display);
+      font-weight: 300;
+      font-size: clamp(1.25rem, 2.2vw, 1.75rem);
+      line-height: 1.4;
+      margin: 0 0 clamp(2.5rem, 6vh, 4rem);
+      max-width: 34rem;
+    }
+
+    .work { list-style: none; margin: 0; padding: 0; display: grid; gap: 1.1rem; }
+    .work a {
+      font-family: var(--text);
+      font-size: 0.95rem;
+      line-height: 1.5;
+      color: inherit;
+      text-decoration: none;
+      display: inline-block;
+    }
+    .work .name {
+      font-weight: 500;
+      text-decoration: underline;
+      text-decoration-thickness: 1px;
+      text-underline-offset: 0.3em;
+      transition: text-underline-offset 160ms ease;
+    }
+    .work .desc { font-weight: 400; }
+    .work a:hover .name { text-underline-offset: 0.45em; }
+
+    footer {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.25rem clamp(2.5rem, 6vw, 5rem);
+      font-family: var(--text);
+      font-size: 0.8rem;
+      line-height: 1.7;
+    }
+    footer p { margin: 0; }
+    footer a { color: inherit; text-decoration: none; }
+    footer a:hover { text-decoration: underline; text-underline-offset: 0.3em; }
+
+    a:focus-visible { outline: 1.5px solid currentColor; outline-offset: 4px; border-radius: 2px; }
+
+    @media (prefers-reduced-motion: reduce) {
+      * { transition: none !important; }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header>
+      <a class="logo" href="/" aria-label="Rosa Northstar, home">
+        <svg viewBox="-100 -110 200 220" role="img" aria-hidden="true" focusable="false">
+          <g fill="none" stroke="currentColor" stroke-width="10" stroke-linejoin="miter" stroke-linecap="butt">
+            <polygon points="0,-100 86.6,-50 86.6,50 0,100 -86.6,50 -86.6,-50"/>
+            <line x1="-86.6" y1="-50" x2="86.6" y2="50"/>
+            <line x1="-43.3" y1="-75" x2="8.66" y2="5"/>
+            <line x1="28.87" y1="-83.33" x2="8.66" y2="5"/>
+            <line x1="-21.65" y1="-87.5" x2="23.82" y2="-61.25"/>
+            <line x1="86.6" y1="-50" x2="28.87" y2="16.67"/>
+          </g>
+        </svg>
+      </a>
+    </header>
+
+    <main>
+      <h1>Rosa Northstar is an AI product designer who builds.</h1>
+      <p class="lede">From strategy to architecture to working code, for products where mistakes are costly.</p>
+
+      <ul class="work">
+        <li>
+          <a href="#">
+            <span class="name">TomoCare</span>
+            <span class="desc">&nbsp;→ a governed multi-agent AI system, designed and built end to end</span>
+          </a>
+        </li>
+        <li>
+          <a href="#">
+            <span class="name">Buyback Automation</span>
+            <span class="desc">&nbsp;→ in production, freed 3.5 agents for other work</span>
+          </a>
+        </li>
+      </ul>
+    </main>
+
+    <footer>
+      <div>
+        <p><a href="mailto:momorosa.design@gmail.com">momorosa.design@gmail.com</a></p>
+        <p>San Francisco</p>
+      </div>
+      <div>
+        <p><a href="https://www.linkedin.com/in/rosachoi7">LinkedIn</a></p>
+        <p><a href="https://github.com/momorosa">GitHub</a></p>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
